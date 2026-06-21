@@ -1,0 +1,127 @@
+
+body{
+
+font-family:Arial;
+background:#eee;
+text-align:center;
+}
+
+
+#contenido {
+    text-align: left;
+}
+
+
+.panel{
+
+margin:30px;
+
+}
+
+
+textarea{
+
+width:400px;
+height:100px;
+font-size:20px;
+padding:10px;
+
+}
+
+
+
+button{
+
+padding:12px 25px;
+margin:10px;
+background:#2563eb;
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+
+}
+
+
+
+#hoja{
+
+
+width:800px;
+
+min-height:1100px;
+
+background:white;
+
+margin:auto;
+
+padding:50px;
+
+
+box-sizing:border-box;
+
+
+}
+
+
+
+#titulo{
+
+font-size:28px;
+margin-bottom:50px;
+
+}
+
+
+
+/*
+Zona de escritura
+*/
+
+
+.control-opacidad{
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px;
+  font-size: 16px;
+}
+
+.control-opacidad input[type=range]{
+  width: 160px;
+  cursor: pointer;
+}
+
+
+.linea{
+    margin-bottom:20px;
+}
+
+
+
+
+@font-face {
+  font-family: "LearningCurveDashed";
+  src: url("fonts/LearningCurveDashed.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "KGPrimaryDots";
+  src: url("fonts/KGPrimaryDots.ttf") format("truetype");
+}
+
+.texto{
+font-family: "LearningCurveDashed", cursive;
+font-weight: 400;
+font-size: 90px;
+color: rgba(0, 0, 0, 0.4);
+line-height: 1.2;
+
+}
+
+.primera-letra{
+font-family: "KGPrimaryDots", cursive;
+font-size: 90px;
+}
+
+

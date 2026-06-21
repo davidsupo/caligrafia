@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<title>Generador de Caligrafía</title>
+
+<link rel="stylesheet" href="style.css">
+
+
+
+</head>
+
+
+<body>
+
+
+<h1>
+✏️ Generador de hojas de caligrafía
+</h1>
+
+
+<div class="panel">
+
+<div class="texto">
+<textarea id="texto">
+Mi mamá me mima
+</textarea>
+</div>
+
+
+<button onclick="generar()">
+Generar hoja
+</button>
+
+
+<button onclick="pdf()">
+Descargar PDF
+</button>
+
+
+<div class="control-opacidad">
+  <label for="opacidad">Opacidad: <span id="valor-opacidad">0.5</span></label>
+  <input type="range" id="opacidad" min="0.05" max="1" step="0.05" value="0.5"
+    oninput="ajustarOpacidad(this.value)">
+</div>
+
+
+</div>
+
+
+
+<div id="hoja">
+
+
+
+<div id="contenido"></div>
+
+
+</div>
+
+
+
+<script src="
+https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js">
+</script>
+
+
+<script src="
+https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js">
+</script>
+
+
+<script src="app.js"></script>
+
+
+</body>
+
+</html>
